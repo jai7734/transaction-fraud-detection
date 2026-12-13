@@ -1,0 +1,64 @@
+{
+  "dataset": "ULB Credit Card Fraud Detection (Zenodo record 7395559)",
+  "target": "Class",
+  "split_strategy": "chronological by Time; 70% train / 15% validation / 15% test",
+  "threshold_selection": {
+    "constraint": "maximize recall subject to validation FPR <= 0.01",
+    "validation_metrics": {
+      "threshold": 0.9741792932289002,
+      "average_precision_pr_auc": 0.5547297487766931,
+      "roc_auc": 0.9092816125629907,
+      "precision": 0.11556603773584906,
+      "recall": 0.875,
+      "f1": 0.20416666666666666,
+      "false_positive_rate": 0.008789405836165476,
+      "true_negatives": 42290,
+      "false_positives": 375,
+      "false_negatives": 7,
+      "true_positives": 49
+    }
+  },
+  "test_metrics_at_validation_selected_threshold": {
+    "threshold": 0.9741792932289002,
+    "average_precision_pr_auc": 0.3938432029491196,
+    "roc_auc": 0.8344366876385859,
+    "precision": 0.09725685785536159,
+    "recall": 0.75,
+    "f1": 0.17218543046357615,
+    "false_positive_rate": 0.008483712209983596,
+    "true_negatives": 42308,
+    "false_positives": 362,
+    "false_negatives": 13,
+    "true_positives": 39
+  },
+  "test_metrics_at_default_threshold_0_5": {
+    "threshold": 0.5,
+    "average_precision_pr_auc": 0.3938432029491196,
+    "roc_auc": 0.8344366876385859,
+    "precision": 0.04294478527607362,
+    "recall": 0.8076923076923077,
+    "f1": 0.08155339805825243,
+    "false_positive_rate": 0.021935786266697913,
+    "true_negatives": 41734,
+    "false_positives": 936,
+    "false_negatives": 10,
+    "true_positives": 42
+  },
+  "rows": {
+    "train": 199364,
+    "validation": 42721,
+    "test": 42722
+  },
+  "fraud_counts": {
+    "train": 384,
+    "validation": 56,
+    "test": 52
+  },
+  "fraud_rates": {
+    "train": 0.0019261250777472363,
+    "validation": 0.001310830738980829,
+    "test": 0.0012171714807359207
+  },
+  "scale_pos_weight": 518.1770833333334,
+  "best_iteration": 7
+}
